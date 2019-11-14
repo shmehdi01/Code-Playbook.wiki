@@ -10,6 +10,8 @@ Welcome to the Code-Playbook wiki!
 
 
 ## S H Mehdi
-[shmehdi01@gmail.com](mailto:shmehdi01@gmail.com]
+[shmehdi01@gmail.com](shmehdi01@gmail.com]
+
 [YouTube](https://www.youtube.com/user/Shmehdi5)
+
 [Instagram](https://www.instagram.com/hackyrizz/)
